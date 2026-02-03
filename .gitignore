@@ -1,0 +1,8 @@
+# Build artifacts
+/build/
+/fp_height_sdk/lib/
+/fp_height_sdk/example/height_demo
+*.o
+*.so
+CMakeCache.txt
+CMakeFiles/

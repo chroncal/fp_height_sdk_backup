@@ -1,0 +1,20 @@
+{
+  "driver": {
+    "x": 665,
+    "y": 158,
+    "width": 448,
+    "height": 450,
+    "upper_threshold_y": 158,
+    "lower_threshold_y": 360,
+    "shoulder_reference_y": 360
+  },
+  "passenger": {
+    "x": 166,
+    "y": 158,
+    "width": 448,
+    "height": 450,
+    "upper_threshold_y": 158,
+    "lower_threshold_y": 360,
+    "shoulder_reference_y": 360
+  }
+}

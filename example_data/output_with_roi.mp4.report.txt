@@ -1,0 +1,17 @@
+Height Detection Report
+=======================
+
+Input video: /mnt/disk1/sujingyang/intelligent-drive/图片生成驾驶视频.mp4
+Output video: output_with_roi.mp4
+Video size: 1280x720
+Video FPS: 24
+Total frames: 192
+Average inference time: 398.404 ms
+
+Driver Seat:
+  Too short: 0 frames
+  Too tall: 0 frames
+
+Passenger Seat:
+  Too short: 0 frames
+  Too tall: 0 frames
